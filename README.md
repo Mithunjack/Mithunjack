@@ -1,21 +1,9 @@
 ### Hi there 🖐, I am  **Mithun**  <img height="40" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/> 
 
-- 🌐 Website: **[mithundas.de](https://mithundas.de)**, my portfolio with case studies of my ML projects, a small assistant you can ask about my work, and my blog.
+- 🌐 Website: **[mithundas.de](https://mithundas.de)**, my portfolio with case studies of my ML projects. I also write a blog there, explaining machine learning and computer vision ideas in short posts.
 - 🏛️ Education: Completed my Master's Degree in Computer Science (Major in Data Science and Machine Learning) at [Christian-Albrechts-Universität zu Kiel, Germany](https://www.uni-kiel.de/de/).
 - ⛑️ Profession: Machine Learning Engineer in Frankfurt am Main, working on 3D computer vision (point clouds, NeRF, Gaussian Splatting), RAG and forecasting. Until April 2026 I worked at [DigitalTwin Technology](https://digitaltwin.technology/) on three EU research projects. Now open to ML engineering roles and doctoral positions in Germany.
 - 🎭 Who am I: I'm a super friendly guy who loves doing what he enjoys!! Definitely not just a nerdy CS guy. I enjoy playing Table Tennis 🏓, Basketball 🏀, and Football ⚽, Cycling 🚴. What best represents me is meeting new people and chatting with them for hours!
-
-### Blog ✍️
-
-I write short posts that explain one machine learning or computer vision idea in about five minutes, with pictures and a source for every fact. Read them at **[mithundas.de/blog](https://mithundas.de/blog/)** or follow the [RSS feed](https://mithundas.de/rss.xml).
-
-<!-- BLOG-POST-LIST:START -->
-- [How does a model learn?](https://mithundas.de/blog/how-does-a-model-learn/)
-- [Classification, regression, segmentation and clustering, simply explained](https://mithundas.de/blog/classification-regression-segmentation-clustering/)
-- [Neural networks, CNNs and computer vision: how they connect](https://mithundas.de/blog/neural-networks-cnns-computer-vision/)
-- [How did computer vision start?](https://mithundas.de/blog/how-computer-vision-started/)
-- [PyTorch or TensorFlow: what is the difference?](https://mithundas.de/blog/pytorch-vs-tensorflow/)
-<!-- BLOG-POST-LIST:END -->
 
 ### Skills 👨‍💻
 
@@ -70,7 +58,6 @@ I write short posts that explain one machine learning or computer vision idea in
 
 #### Let's Connect!
 
-[![Website](https://img.shields.io/badge/mithundas.de-0b0d10?style=flat-square&logo=googlechrome&logoColor=38bdf8)](https://mithundas.de)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithun-das-2a179614a/)
 [![email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mithund654@gmail.com)
 [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=flat-square&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/11016112/mithun-das)
