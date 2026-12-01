@@ -1,9 +1,13 @@
 ### Hi there 🖐, I am  **Mithun**  <img height="40" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/> 
 
-- 🌐 Website: **[mithundas.de](https://mithundas.de)**, my portfolio with case studies of my ML projects. I also write a blog there, explaining machine learning and computer vision ideas in short posts.
+- 🌐 Website: **[mithundas.de](https://mithundas.de)**, my portfolio with case studies of my ML projects, a small assistant you can ask about my work, and my blog.
 - 🏛️ Education: Completed my Master's Degree in Computer Science (Major in Data Science and Machine Learning) at [Christian-Albrechts-Universität zu Kiel, Germany](https://www.uni-kiel.de/de/).
 - ⛑️ Profession: Machine Learning Engineer in Frankfurt am Main, working on 3D computer vision (point clouds, NeRF, Gaussian Splatting), RAG and forecasting. Until April 2026 I worked at [DigitalTwin Technology](https://digitaltwin.technology/) on three EU research projects. Now open to ML engineering roles and doctoral positions in Germany.
 - 🎭 Who am I: I'm a super friendly guy who loves doing what he enjoys!! Definitely not just a nerdy CS guy. I enjoy playing Table Tennis 🏓, Basketball 🏀, and Football ⚽, Cycling 🚴. What best represents me is meeting new people and chatting with them for hours!
+
+### Blog ✍️
+
+I write short posts that explain one machine learning or computer vision idea in about five minutes, with pictures and a source for every fact. Read them at **[mithundas.de/blog](https://mithundas.de/blog/)**.
 
 ### Skills 👨‍💻
 
